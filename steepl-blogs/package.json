@@ -1,0 +1,59 @@
+{
+  "name": "@steepl/blogs",
+  "version": "0.1.0",
+  "description": "User authentication and blogs management for Steepl CMS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "payload",
+    "plugin",
+    "steepl",
+    "blogs",
+    "blog"
+  ],
+  "author": "Steepl",
+  "license": "MIT",
+  "peerDependencies": {
+    "payload": "^3.0.0",
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0",
+    "next": "^14.0.0 || ^15.0.0",
+    "@chakra-ui/react": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@chakra-ui/react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "payload": "^3.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next": "^15.0.0",
+    "@chakra-ui/react": "^3.0.0",
+    "@steepl/core": "file:../steepl-core",
+    "typescript": "^5.3.0",
+    "@types/react": "^19.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/steepl/steepl-plugins"
+  },
+  "dependencies": {}
+}

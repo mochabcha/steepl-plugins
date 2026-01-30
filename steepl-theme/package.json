@@ -1,0 +1,34 @@
+{
+  "name": "@steepl/theme",
+  "version": "0.1.0",
+  "description": "Default Steepl theme - Chakra UI theme system with CSS variable integration",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --external @chakra-ui/react --external react",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["steepl", "theme", "chakra-ui", "design-system"],
+  "author": "Steepl",
+  "license": "MIT",
+  "peerDependencies": {
+    "@chakra-ui/react": "^3.0.0",
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@chakra-ui/react": "^3.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^19.0.0",
+    "tsup": "^8.0.0"
+  },
+  "files": ["dist"]
+}

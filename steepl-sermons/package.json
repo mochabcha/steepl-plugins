@@ -1,0 +1,47 @@
+{
+  "name": "@steepl/sermons",
+  "version": "0.1.0",
+  "description": "User authentication and sermons management for Steepl CMS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "payload",
+    "plugin",
+    "steepl",
+    "sermons",
+    "users"
+  ],
+  "author": "Steepl",
+  "license": "MIT",
+  "peerDependencies": {
+    "payload": "^3.0.0",
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@steepl/core": "file:../steepl-core",
+    "payload": "^3.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^19.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/steepl/steepl-plugins"
+  },
+  "dependencies": {}
+}

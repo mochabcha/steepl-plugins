@@ -1,0 +1,28 @@
+{
+  "name": "steepl-plugins-dev",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Steepl CMS Plugin Development Workspace (not published)",
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:core": "pnpm --filter @steepl/core build",
+    "dev": "pnpm -r --parallel dev",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "clean": "pnpm -r clean && rm -rf node_modules",
+    "publish:all": "pnpm -r publish --access public"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.3.0",
+    "payload": "^3.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

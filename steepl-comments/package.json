@@ -1,0 +1,50 @@
+{
+  "name": "@steepl/comments",
+  "version": "0.1.0",
+  "description": "User authentication and comments management for Steepl CMS",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --external payload --external react",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "payload",
+    "plugin",
+    "steepl",
+    "comments",
+    "users"
+  ],
+  "author": "Steepl",
+  "license": "MIT",
+  "peerDependencies": {
+    "payload": "^3.0.0",
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@steepl/core": "file:../steepl-core",
+    "payload": "^3.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^19.0.0",
+    "tsup": "^8.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/steepl/steepl-plugins"
+  },
+  "dependencies": {}
+}
